@@ -1,11 +1,38 @@
-# Task 1 - Python Introduction
+# Task 1 – Python Introduction
 
-This folder contains my Python internship Task 1 practical work.
+## Internship
+Python Programming Winter Internship
 
-## Topics Covered
+## About This Task
+This project covers the fundamentals of Python programming. It demonstrates basic programming concepts through practical examples and exercises.
+
+## Concepts Covered
 - Variables
-- Data Types
+- Python Data Types
 - If-Else Statements
+- Conditional Statements
+- Basic Input and Output
 
-## Language
-Python
+## Practical Programs
+1. Variables demonstration
+2. Data types identification
+3. Positive, negative and zero number checker
+4. Even and odd number checker
+
+## Technologies Used
+- Python
+- Google Colab
+- GitHub
+
+## Official Python Tutorial
+https://docs.python.org/3/tutorial/introduction.html
+
+## Project Files
+- `variables.py`
+- `data_types.py`
+- `if_else.py`
+- `screenshots/`
+- `Python_Internship_Task_1.ipynb`
+
+## Learning Outcome
+Through this task, I practised storing data in variables, identifying data types, taking user input and using conditional statements to solve basic programming problems.
